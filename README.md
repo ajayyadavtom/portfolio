@@ -10,7 +10,7 @@ runs offline and deploys anywhere. Built from my GitHub projects and profile.
 ## Sections
 - Hero (generated video + headline)
 - About
-- What I do (full-stack web, on-device AI, mobile/offline-first, fundamentals)
+- What I do (full-stack web, on-device AI, mobile/offline-first, fundamentals)  
 - Selected work (Bharat Vision, Lucy Voice Agent, Arogya Mitra 2.0, Beacon of Balance, Student Wellness App, Microsoft Learn Hub)
 - Milestones
 - Contact
